@@ -1,0 +1,36 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sfondo blu di Pisa -->
+  <rect width="1024" height="1024" fill="#1976D2"/>
+  
+  <!-- Torre Pendente stilizzata più grande -->
+  <rect x="400" y="200" width="224" height="560" fill="#FFFFFF" rx="16"/>
+  
+  <!-- Base della torre -->
+  <rect x="360" y="720" width="304" height="80" fill="#FFFFFF" rx="16"/>
+  
+  <!-- Livelli della torre -->
+  <rect x="440" y="240" width="144" height="40" fill="#1976D2" rx="8"/>
+  <rect x="440" y="300" width="144" height="40" fill="#1976D2" rx="8"/>
+  <rect x="440" y="360" width="144" height="40" fill="#1976D2" rx="8"/>
+  <rect x="440" y="420" width="144" height="40" fill="#1976D2" rx="8"/>
+  <rect x="440" y="480" width="144" height="40" fill="#1976D2" rx="8"/>
+  <rect x="440" y="540" width="144" height="40" fill="#1976D2" rx="8"/>
+  
+  <!-- Campana in cima -->
+  <circle cx="512" cy="160" r="50" fill="#FFFFFF"/>
+  <circle cx="512" cy="160" r="30" fill="#1976D2"/>
+  
+  <!-- Auto stilizzata -->
+  <rect x="200" y="800" width="160" height="80" fill="#FFFFFF" rx="40"/>
+  <circle cx="240" cy="880" r="24" fill="#1976D2"/>
+  <circle cx="320" cy="880" r="24" fill="#1976D2"/>
+  <rect x="220" y="820" width="120" height="40" fill="#1976D2" rx="20"/>
+  
+  <!-- Parcheggio simbolo -->
+  <rect x="700" y="800" width="120" height="80" fill="#FFFFFF" rx="16"/>
+  <text x="760" y="850" text-anchor="middle" fill="#1976D2" font-family="Arial, sans-serif" font-size="48" font-weight="bold">P</text>
+  
+  <!-- Testo ParkAI -->
+  <text x="512" y="920" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="48" font-weight="bold">ParkAI Pisa</text>
+  <text x="512" y="960" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" opacity="0.8">Intelligent Parking</text>
+</svg>
